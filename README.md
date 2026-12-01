@@ -64,4 +64,4 @@ Les données de `data/ifrap.json` appartiennent à la Fondation IFRAP, et les pr
 
 ## Contact
 
-Éditeur : Charlélie Buchholz • chr2l — <contact@elie.place> (voir les [mentions légales](https://politicomp.elie.place/conditions.html)).
+Éditeur : un particulier, anonyme — <contact@elie.place> (voir les [mentions légales](https://politicomp.elie.place/conditions.html)).

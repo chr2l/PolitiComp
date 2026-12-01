@@ -28,7 +28,7 @@ Les détails du serveur de l'éditeur ne sont pas dans ce dépôt (dépôt publi
 - `dev` : travail en cours. Merge `dev` → `main` quand c'est testé.
 
 ## Ne jamais commiter (dépôt public)
-Adresses IP, chemins locaux, détails du serveur maison, e-mails perso, clés ou mots de passe. Seules infos perso autorisées : celles des mentions légales (nom de l'éditeur, contact@elie.place).
+Adresses IP, chemins locaux, détails du serveur maison, e-mails perso, clés ou mots de passe. Aucun nom ni pseudo de l'éditeur : il est anonyme (LCEN 6-III-2). Seul contact affiché : contact@elie.place.
 
 ## Journal
 - 2026-10-08 : passage sur Git (dépôt privé chr2l/PolitiComp), audit sécurité OK, .gitignore.
@@ -37,7 +37,7 @@ Adresses IP, chemins locaux, détails du serveur maison, e-mails perso, clés ou
 - 2026-11-04 : clés d'API retirées ; « Connecter mon IA » lance une IA gratuite dans le navigateur (WebLLM).
 - 2026-11-04 : connecteur MCP (/mcp) pour brancher Claude / ChatGPT sans clé.
 - 2026-11-04 : boutons « Ajouter à Claude / ChatGPT » (lien claude.ai pré-rempli non officiel + adresse copiée).
-- 2026-11-04 : mentions légales (Charlélie Buchholz • chr2l, contact@elie.place, auto-hébergé). PR #5 fusionnée.
+- 2026-11-04 : mentions légales (contact@elie.place). PR #5 fusionnée.
 - 2026-11-04 : face-à-face : en-tête des candidats plus fin et collé sous la vraie barre du haut ; cases vides réduites.
 - 2026-11-04 : version du comparateur publiée dans Claude + bouton « Ouvrir dans Claude ».
 - 2026-11-06 : retrait de Claude (bouton, connecteur /mcp) et d'Ollama ; seule l'IA téléchargée reste, avec effacement automatique.
@@ -66,3 +66,4 @@ Adresses IP, chemins locaux, détails du serveur maison, e-mails perso, clés ou
 - 2026-11-11 : pied de page : ligne « Infos relevées le … · mises à jour chaque semaine » (date du relevé IFRAP, `fetchedAt`), avec petite horloge ; FR et EN.
 - 2026-11-11 : termes compliqués des propositions (taxe Zucman, AME, 49.3…) soulignés en pointillé : survol ou toucher = bulle d'explication neutre (FR/EN) + lien Wikipédia (W). Données : `data/glossaire.json` ; `node scripts/check-glossaire.js` vérifie le fichier et liste les sigles pas encore expliqués (pour la mise à jour de chaque semaine).
 - 2026-11-22 : affichage téléphone corrigé (ombre du panneau de discussion sur le bord droit, listes du face-à-face qui dépassaient, face-à-face en une colonne) ; relevé IFRAP : « -&gt; » affiché en clair et « Chiffrage : [object Object] » retiré (fetch-ifrap.js corrigé).
+- 2026-12-01 : mentions légales alignées sur les autres sites elie.place : éditeur anonyme (LCEN 6-III-2), contact@elie.place pour les droits RGPD, hébergeur Cloudflare Pages avec téléphone, code source chez GitHub. Nom retiré du README et des notes.
